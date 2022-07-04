@@ -1,0 +1,1 @@
+Silahkan Instal file APK-nya kemudian arahkan kamera ke marker sesuai dengan hal yang anda ingin ketahui
